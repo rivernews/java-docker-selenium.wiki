@@ -9,7 +9,7 @@
     - Indeed, we can make the executable from the devcontainer, and that should be its main purpose - dev and compile (generate) java executable, or JAR. And we can test it locally to run the scraper.
 - At this point we havne't think of database or data store. But we're confident Java can handle all at the end, just need some learning time.
 - [x] We can further explore selenium and interaction with glassdoor webpage.
-- [ ] Design scrapping flow.
+- [x] Design scrapping flow.
 - [ ] We need to start thinking about how the data pipeline and data store looks like.
 - [ ] Before deployment, we need to figure out a way to build and launch via container. Also need to think about how to streamline the process. [This SO explains all](https://stackoverflow.com/questions/27767264/how-to-dockerize-maven-project-and-how-many-ways-to-accomplish-it) - from build using docker, to execute in docker using JRE-installed image.
 - [ ] Deployment will be a different story - and the good news is probably the executable can be run in selenium container, since it has JRE. We might not just want executing JAR at the end, we may want a web server that can manage executing JAR, or do cronjob. Still, the minimal requirement will be generating a container w/ JAR, and use K8 cronjob to run the container. To sum up:
