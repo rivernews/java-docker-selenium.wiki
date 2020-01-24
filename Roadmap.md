@@ -1,3 +1,10 @@
+# Qualitative Data Research Project
+
+1. Scrapping data
+1. Data storing (archiving)
+1. Data pipeline: from scaling up scraper to cloud automation
+1. NLP analysis
+
 ## Goal: test out Scraper in Java
 
 - [x] Setup [docker container](https://github.com/SeleniumHQ/docker-selenium) environment based on selenium. Know how to watch the UI.
